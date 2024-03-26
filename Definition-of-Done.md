@@ -1,6 +1,6 @@
 # CONCEPT
 
-### Ik denk dat we deze criteria of een gedeelte hiervan in ieder geval moeten hanteren, eventueel tweaken naar onze wensen.
+_### Ik denk dat we deze criteria of een gedeelte hiervan in ieder geval moeten hanteren, eventueel tweaken naar onze wensen._
 1. **Code Complete:** The code for the feature or user story has been written, reviewed, and tested thoroughly.
 2. **Unit Tests:** All code has accompanying unit tests that cover critical functionality and edge cases.
 3. **Integration Tests:** Integration tests have been conducted to ensure that the new feature integrates smoothly with the existing codebase and does not cause regressions.
@@ -11,7 +11,7 @@
 8. **Deployment Ready:** The feature is ready for deployment to production, including necessary configuration changes and deployment scripts.
 9. **Feedback Incorporated:** Feedback from stakeholders or users has been incorporated, and any necessary adjustments have been made.
 
-### Potentieel extra criteria
+_### Potentieel extra criteria_
 10. **Performance:** Performance benchmarks have been met, and the feature does not significantly degrade the overall performance of the application.
 11. **Documentation:** Relevant documentation, such as API documentation, user guides, or technical documentation, has been updated or created.
 12. **Quality Assurance (QA) Testing:** The feature has been tested rigorously by QA engineers to ensure its functionality, usability, and compatibility across different environments and devices.
