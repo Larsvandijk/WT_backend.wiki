@@ -1,5 +1,3 @@
-Welcome to the WT_backend wiki!
-
 # What is the problem?
 Er ontbreekt overzicht in lesmateriaal waar WT over beschikt. Hieronder valt het volgende:
 - Onduidelijkheid over welk lesmateriaal WT/trainers beschikken
