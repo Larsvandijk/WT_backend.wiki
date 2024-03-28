@@ -22,6 +22,6 @@ This section of the wiki provides a conceptual overview of the various pages and
 
 * **Book Details**: The book detail page provides detailed information about a specific book, authors, publication dates, and any ratings and reviews. It allows users to learn more about books before borrowing or purchasing them.
 
-* **Loan Management Page**: The loan management page tracks which users borrow which books and provides functionalities for users to manage their borrowed materials. Administrators also have access to this page to monitor and manage the lending process.
+* **Borrow Management Page**: The Borrow management page tracks which users borrow which books and provides functionalities for users to manage their borrowed materials. Administrators also have access to this page to monitor and manage the borrrowing process.
 
 These are conceptual plans for the pages and interfaces of the application. Actual development and designs are yet to take place. This information can help developers and stakeholders gain a better understanding of the planned functionality and user experience of the application.
