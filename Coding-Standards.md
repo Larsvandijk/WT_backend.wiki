@@ -1,13 +1,13 @@
 URL endpoints
-> geen hyphens
-> enkelvoud
-> lowercase
-> object/actie (bijv. book/create)
+* geen hyphens
+* enkelvoud
+* lowercase
+* object/actie (bijv. book/create)
 
 Dto
-> Create dto's geen id property
-> Elke operation (behavalve read) een response dto meegeven
-> Default ReadObjectDto, CreateObjectDto, UpdateObjectDto
+* create dto's horen geen id property te krijgen
+* elke operation die met de frontend communiceert moet je een response dto meegeven
+* naamgeving default dto's voorbeeld: ReadObjectDto, CreateObjectDto, UpdateObjectDto (Object = User, Book, etc.)
 
 Classes
-> Volgorde houden van properties --> getters en setters
+* volgorde houden van properties bovenaan, getters en setters onderaan
