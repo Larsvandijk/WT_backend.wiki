@@ -33,4 +33,20 @@ No data is send back to the front-end only whether the request was successful or
 
 ## User
 
+### User/{id}
+This endpoint expects a Get request.
+Calling this endpoint returns a user with the given id.
+
+The input it expects is a number denoting the id of a user.
+
+The data send back to the front-end is an object containing the following properties:
+* Id: Long.
+* firstName String.
+* lastName String.
+* email String.
+* role
+* reviews List<Long>. The ids of all reviews connected to this user.
+* reservations List<Long>. The ids of all reservations connected to this user.
+* loans List<Long>. The ids of all loans connected to this user.
+
 
