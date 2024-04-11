@@ -5,7 +5,7 @@ An overview of all endpoints for the backend describing:
 * The response it sends to the front-end.
 
 Every response is in the form of a responseDto containing:
-* success: boolean. Denotes whether the request was a success.
+* success: boolean. Represents whether the request was a success.
 * data: Object. Contains the information returned by the back-end if the request was successful.
 * errors: List<String>. A list containing the errors if the request was a failure.
 * validationMessage: String. A string message further explaining what happened in the backend.
