@@ -3,15 +3,15 @@ This guide will guide you from start to finish on setting up the project on your
 
 # Database setup
 1. Start up XAMP/MAMP to get access to your phpMyAdmin interface. 
-2. Create a new database names `wtacademy` (if it doesn't exist yet).
+2. Create a new database named `wtacademy` (if it doesn't exist yet).
 
 # Backend setup
 1. Make sure you're on the main branch in the `wt_backend` repo and pull the newest changes
-2. Open the project in eclipse
+2. Open the project in Eclipse
 3. Press the green play button in the toolbar to startup the application
 
 ## For Mac users
-Because the Mac uses different port numbers and passwords, its necessary to create environment variables so the backend knows what endpoint for the database and password to use.
+Because the Mac uses different port numbers and passwords, its necessary to create environment variables so the backend knows what endpoint for the database and password to use. You only have to do this once to set everything up.
 
 1. Navigate to `Run > Run Configurations...`
 2. Click the `Environment` tab
