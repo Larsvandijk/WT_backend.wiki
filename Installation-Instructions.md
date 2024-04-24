@@ -25,7 +25,7 @@ Because the Mac uses different port numbers and passwords, its necessary to crea
 * Note that your password might be different depending on what your changed it to
 
 # Frontend
-If you haven't already, first install the Angular CLI tools by running the following command in your terminal `npm install -g @angular/cli`
+If you haven't already, first install the Angular CLI tools. To check if the tools are installed, run `ng --version` in your terminal. If it doesn't show a version number, you have to install the tools by running the following command in your terminal `npm install -g @angular/cli`.
 
 1. Make sure you're on the main branch in the `wt_frontend` repo and pull the newest changes
 2. Open your terminal
