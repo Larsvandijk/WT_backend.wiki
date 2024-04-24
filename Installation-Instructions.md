@@ -31,6 +31,7 @@ If you haven't already, first install the Angular CLI tools by running the follo
 2. Open your terminal
 3. Navigate to the `wt_frontend` repository
 4. Run the `npm install` command to install all the packages needed to run the frontend
-5. Run the `ng serve` command to start up the frontend
-6. Navigate in your browser to `localhost:4200`
+5. Run the `ng serve --open` command to start up the frontend
+
+The site should open automatically in your browser on url `localhost:4200`
 
